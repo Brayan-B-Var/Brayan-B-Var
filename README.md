@@ -7,7 +7,7 @@
   - WayFinder AI, Car Rental Website, and Employee Management System have no public repository yet.
 -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,28:1e1b4b,62:6d28d9,100:22d3ee&height=210&section=header&animation=twinkling" width="100%" alt="Flowing neon gradient banner" />
+[<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,28:1e1b4b,62:6d28d9,100:22d3ee&height=210&section=header&animation=twinkling" width="100%" alt="Flowing neon gradient banner" />](https://jissjames322.github.io/portfolio/)
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=30&duration=2200&pause=1400&color=E9D5FF&center=true&vCenter=true&width=720&height=70&lines=HEY%2C+I%27M+BRAYAN+%F0%9F%91%8B" alt="HEY, I'M BRAYAN" />
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&duration=2600&pause=800&color=22D3EE&center=true&vCenter=true&width=680&height=50&lines=MCA+Student;Aspiring+Data+Analyst;Python+Developer;SQL+Enthusiast;Machine+Learning+Explorer" alt="MCA Student, Aspiring Data Analyst, Python Developer, SQL Enthusiast, Machine Learning Explorer" />
 **Brayan B Varghese** · MCA Student · MACFAST, Thiruvalla
