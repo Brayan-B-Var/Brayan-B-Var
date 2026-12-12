@@ -1,9 +1,8 @@
 # ◈ BRAYAN B VARGHESE
 
-\<p align="center">
-&#x20; \<img src="assets/neon-cyber-banner.png" width="100%" alt="Neon Cyber Developer Banner"/>
-\</p>
-
+<img src="assets/neon-cyber-banner-2.png"
+     width="100%"
+     alt="Brayan's Neon Developer Banner"/>
 \<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+DIGITAL+SPACE;ASPIRING+DATA+ANALYST;PYTHON+%7C+SQL+%7C+AI+ENTHUSIAST;INNOVATE.+BUILD.+EVOLVE](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=WELCOME+TO+MY+DIGITAL+SPACE;ASPIRING+DATA+ANALYST;PYTHON+%7C+SQL+%7C+AI+ENTHUSIAST;INNOVATE.+BUILD.+EVOLVE)." />
 \</p>
