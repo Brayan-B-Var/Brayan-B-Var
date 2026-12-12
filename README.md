@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/halo-banner.webp" width="100%" alt="Black and white cinematic halo banner" />
+<img src="assets/welcome.jpg" width="100%" alt="Black and white cinematic halo banner" />
 
 <br/>
 
