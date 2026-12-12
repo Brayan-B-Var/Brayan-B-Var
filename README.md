@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/meow.jpg" width="100%" alt="Black and white cinematic halo banner" />
+<img src="assets/hands.jpg" width="100%" alt="Black and white cinematic halo banner" />
 
 <br/>
 
