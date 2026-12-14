@@ -1,7 +1,16 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=brayan-b-var"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=dark&v=2026-11-11" width="100%" alt="Brayan B varghese's repositories as an aquarium" />
-</picture></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=brayan-b-var">
+  <picture>
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=light&v=2026-12-14"
+    />
+    <img
+      src="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=dark&v=2026-12-14"
+      width="100%"
+      alt="Brayan's GitHub repository aquarium"
+    />
+  </picture>
+</a>
 
 <sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
