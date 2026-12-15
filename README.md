@@ -2,10 +2,10 @@
   <picture>
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=light&v=2026-12-14"
+      srcset="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=light&v=2026-12-15"
     />
     <img
-      src="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=dark&v=2026-12-14"
+      src="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=dark&v=2026-12-15"
       width="100%"
       alt="Brayan's GitHub repository aquarium"
     />
