@@ -2,10 +2,10 @@
   <picture>
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=light&v=2026-12-14"
+      srcset="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=light&v=2026-12-15"
     />
     <img
-      src="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=dark&v=2026-12-14"
+      src="https://www.gitskins.com/api/section/aqua-tank?username=brayan-b-var&mode=dark&v=2026-12-15"
       width="100%"
       alt="Brayan's GitHub repository aquarium"
     />
@@ -15,7 +15,7 @@
 <sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=brayan-b-var&mode=light&v=2026-11-11" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=brayan-b-var&mode=light&v=2026-12-15" />
   <img src="https://www.gitskins.com/api/section/aqua-about?username=brayan-b-var&mode=dark&v=2026-11-11" width="100%" alt="About Brayan B varghese: MCA Student | Aspiring Data Analyst · Passionate about technology, problem-solving, and building impactful digital solutions" />
 </picture>
 
